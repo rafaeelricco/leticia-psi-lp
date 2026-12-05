@@ -33,7 +33,7 @@ export const AboutMe: React.FC = () => {
                            (TCC).
                         </span>
                         <span>
-                           Pós graduanda em Psicoterapias Baseadas em Evidências: Terapias Cognitivo Comportamentais.
+                           Especialista em Psicoterapias Baseadas em Evidências: Terapias Cognitivo Comportamentais.
                         </span>
                         <span>
                            Meu propósito é oferecer aos meus pacientes um atendimento comprometido, ético e totalmente
@@ -47,7 +47,7 @@ export const AboutMe: React.FC = () => {
                            (TCC).
                         </span>
                         <span>
-                           Pós graduanda em Psicoterapias Baseadas em Evidências: Terapias Cognitivo Comportamentais.
+                           Especialista em Psicoterapias Baseadas em Evidências: Terapias Cognitivo Comportamentais.
                         </span>
                         <span>
                            Meu propósito é oferecer aos meus pacientes um atendimento comprometido, ético e totalmente
